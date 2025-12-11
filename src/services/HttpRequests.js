@@ -1,9 +1,9 @@
 import axios from "axios";
 
-const BASE_URL = "https://localhost:4000/api";
+const BASE_URL_wins = "https://api.fullstackweb.ir/users";
 
-export const axiosInstance = axios.create({
-  baseURL: BASE_URL,
+export const httpReq = axios.create({
+  baseURL: BASE_URL_wins,
   headers: {
     "Content-Type": "application/json",
   },
