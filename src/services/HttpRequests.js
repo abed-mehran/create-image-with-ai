@@ -10,7 +10,7 @@ export const httpReq = axios.create({
 });
 
 export const httpInterceptedServives = axios.create({
-  baseURL: BASE_URL,
+  baseURL: BASE_URL_wins,
   headers: {
     "Content-Type": "application/json",
   },
